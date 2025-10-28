@@ -1,0 +1,7 @@
+<div class="code-container">
+  <button class="copy-btn" (click)="copyCode()">
+    {{ copied ? '✔ Copied!' : '📋 Copy' }}
+  </button>
+
+  <pre><code [class]="'language-' + language">{{ code }}</code></pre>
+</div>

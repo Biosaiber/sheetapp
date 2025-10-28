@@ -1,7 +1,22 @@
 <h1>SheetNote</h1>
 
-<div class="color-input-container">
-  <label for="colorCode">Enter color code:</label>
-  <input id="colorCode" type="text" placeholder="#ff6600" />
-  <div class="color-preview"></div>
-</div>
+
+<h2>For loop</h2>
+<app-code-block
+  [language]="'markup'"
+  [code]="`@for (item of items; track item.name) {
+  <li>{{ item.name }}</li>
+}
+@empty {
+  <li>There are no items.</li>
+}`">
+</app-code-block>
+
+
+
+<h3>🌿 5️⃣ Pridanie súborov do Gitu</h3>
+<app-code-block
+  [language]="'bash'"
+  [code]="`git add .
+git commit -m 'Initial Angular project setup'`">
+</app-code-block>
